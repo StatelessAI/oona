@@ -1,44 +1,47 @@
-<p align="center">
-  <a href="https://oona.statelessai.uk/"><img src="https://oona.statelessai.uk/icon.png" width="80" height="80" alt="Oona"></a>
-</p>
+<p align="right"><strong>English</strong> &nbsp; / &nbsp; <a href="./README.zh-CN.md">简体中文</a></p>
 
-<h1 align="center">Oona</h1>
+[![Oona — Care for them. Care for yourself.](.github/assets/oona-en.png)](https://oona.statelessai.uk/en/)
 
 <p align="center">
-  记录喂养、睡眠和换尿布，和家人分享选好的照护记录。<br>
-  Track feeds, sleep and diaper changes. Choose which entries to share with family.
+  <a href="https://oona.statelessai.uk/en/"><strong>Website</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/StatelessAI/oona/wiki"><strong>Wiki</strong></a> &nbsp; · &nbsp;
+  <a href="https://discord.com/invite/P4STtxTX8A"><strong>Join Discord</strong></a> &nbsp; · &nbsp;
+  <a href="https://oona.statelessai.uk/en/support/"><strong>Help Center</strong></a>
 </p>
 
-<p align="center">
-  <a href="https://oona.statelessai.uk/">官网</a> ·
-  <a href="https://oona.statelessai.uk/en/">Website</a> ·
-  <a href="https://discord.com/invite/P4STtxTX8A"><strong>加入 Discord · Join Discord</strong></a> ·
-  <a href="https://github.com/StatelessAI/oona/wiki">Wiki</a> ·
-  <a href="https://github.com/StatelessAI/oona/issues">Issues</a>
-</p>
+**Oona** brings feeds, naps and diaper changes together on one timeline. When another caregiver takes over, you can share just the details they need, like the time and amount of the last bottle.
 
-## 使用帮助与反馈
+## Getting started
 
-这里是 Oona 的公开社区。想了解怎么记第一顿奶、补记尿布或确认家人能看到什么？从[中文指南](https://github.com/StatelessAI/oona/wiki/Guide-zh-CN)或[官网帮助](https://oona.statelessai.uk/support/)开始。
+<details>
+<summary><strong>How do I log a feed?</strong></summary>
 
-| 我想… | 去哪里 |
-| --- | --- |
-| 问个使用问题，和其他照护者交流 | [加入官方 Discord](https://discord.com/invite/P4STtxTX8A) |
-| 报告故障 | [搜索已有问题](https://github.com/StatelessAI/oona/issues?q=is%3Aissue)，没有相同问题再[提交故障报告](https://github.com/StatelessAI/oona/issues/new?template=bug.yml) |
-| 建议新功能 | [描述使用场景和希望实现的效果](https://github.com/StatelessAI/oona/issues/new?template=feature.yml) |
-| 处理账号、权限或数据清除 | [联系支持](https://oona.statelessai.uk/contact/#privacy) · [隐私与权限](https://oona.statelessai.uk/privacy/) · [删除指南](https://oona.statelessai.uk/data-deletion/) |
+Sign in and choose your baby. On **Today**, tap **Bottle**, check the time and amount, then save. Once you see confirmation, open **Log** to find the entry.
 
-**GitHub 问题对所有人公开，Discord 发言对其他成员可见。** 请用虚构示例。不要发布宝宝照片、家庭资料、健康记录、密码、密钥、验证码、回执查询码或未经脱敏的截图和日志。
+</details>
 
-## Help and feedback
+<details>
+<summary><strong>Can I leave the sleep timer running?</strong></summary>
 
-Welcome to Oona’s public community. For your first bottle entry, a missed diaper change or a question about family sharing, start with the [English guide](https://github.com/StatelessAI/oona/wiki/Guide-en) or the [Help Center](https://oona.statelessai.uk/en/support/).
+Yes. You can leave the timer screen. When your baby wakes up, return to **Sleep**, check the end time and save.
 
-| I want to… | Where to go |
-| --- | --- |
-| Ask a question or chat with other caregivers | [Join the official Discord](https://discord.com/invite/P4STtxTX8A) |
-| Report a bug | [Search existing issues](https://github.com/StatelessAI/oona/issues?q=is%3Aissue) first. If there’s no match, [file a bug report](https://github.com/StatelessAI/oona/issues/new?template=bug.yml). |
-| Suggest a feature | [Describe your task and the outcome you want](https://github.com/StatelessAI/oona/issues/new?template=feature.yml) |
-| Get help with my account, permissions or data | [Contact support](https://oona.statelessai.uk/en/contact/#privacy) · [Privacy and permissions](https://oona.statelessai.uk/en/privacy/) · [Deletion guide](https://oona.statelessai.uk/en/data-deletion/) |
+</details>
 
-**GitHub issues are public. Other members can see your Discord posts.** Use fictional examples. Keep children’s photos, family details, health records, passwords, keys, verification codes and receipt lookup codes private. Redact screenshots and logs before sharing.
+<details>
+<summary><strong>What can my family see?</strong></summary>
+
+Saving a bottle entry keeps it in your account. Open the entry, choose a family member and select the fields you want to share. Recipients manage any copies they have already exported.
+
+</details>
+
+[Read the full guide →](https://github.com/StatelessAI/oona/wiki/Guide-en)
+
+## Feedback
+
+[Search existing issues](https://github.com/StatelessAI/oona/issues?q=is%3Aissue) first. If someone has reported the same problem, add your steps to that thread.
+
+**[Report a bug](https://github.com/StatelessAI/oona/issues/new?template=bug.yml)** &nbsp; · &nbsp; **[Suggest a feature](https://github.com/StatelessAI/oona/issues/new?template=feature.yml)** &nbsp; · &nbsp; [Email feedback](https://oona.statelessai.uk/en/contact/#feedback)
+
+> **Keep personal details private.** GitHub issues are public and Discord posts are visible to other members. Use fictional examples. Leave out photos of children, family and health details, credentials, verification or receipt codes, and unredacted screenshots or logs.
+
+[Account support](https://oona.statelessai.uk/en/contact/#privacy) &nbsp; · &nbsp; [Privacy and permissions](https://oona.statelessai.uk/en/privacy/) &nbsp; · &nbsp; [Data and account deletion](https://oona.statelessai.uk/en/data-deletion/)

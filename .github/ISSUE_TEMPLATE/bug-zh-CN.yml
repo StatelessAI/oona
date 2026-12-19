@@ -1,0 +1,35 @@
+name: 报告故障
+description: 告诉我们如何重现问题，以及你看到了什么。
+body:
+- type: markdown
+  attributes:
+    value: '请先[搜索已有问题](https://github.com/StatelessAI/oona/issues?q=is%3Aissue)，相同问题可在原帖补充。**标题和内容都将公开。** 请使用虚构数据，勿贴宝宝照片、家庭或健康资料、密码、密钥、验证码、回执查询码、原始截图或日志。账号与隐私问题请[联系支持](https://oona.statelessai.uk/contact/#privacy)。
+
+      '
+- type: input
+  id: environment
+  attributes:
+    label: 设备、系统与 Oona 版本
+    description: 网站问题请填写浏览器和版本。
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: 复现步骤
+    description: 从哪个页面开始？依次做了什么？
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: 预期结果
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: 实际结果
+    description: 如果偶尔发生，请说明频率。
+  validations:
+    required: true

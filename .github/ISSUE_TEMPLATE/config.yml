@@ -1,14 +1,17 @@
 blank_issues_enabled: true
 contact_links:
-  - name: 使用指南 · Help and FAQ
+  - name: Oona Help Center
     url: https://github.com/StatelessAI/oona/wiki
-    about: 查看记录、分享和提醒的常见问题。 Get help with entries, sharing and reminders.
-  - name: 官方社区 · Oona Discord
+    about: Find answers about tracking, sharing and reminders.
+  - name: Join Oona on Discord
     url: https://discord.com/invite/P4STtxTX8A
-    about: 与其他用户交流使用方法。 Ask other caregivers how they use Oona.
-  - name: 账号与隐私咨询
-    url: https://oona.statelessai.uk/contact/#privacy
-    about: 通过邮件联系支持，请勿在公开问题中填写个人资料。
+    about: Ask other caregivers a question or share a tip.
   - name: Account and privacy support
     url: https://oona.statelessai.uk/en/contact/#privacy
     about: Contact support by email. Keep personal details out of public issues.
+  - name: 中文帮助中心
+    url: https://github.com/StatelessAI/oona/wiki/Home-zh-CN
+    about: 查看照护记录、家人分享与提醒的常见问题。
+  - name: 账号与隐私咨询
+    url: https://oona.statelessai.uk/contact/#privacy
+    about: 通过邮件联系支持，请勿在公开问题中填写个人资料。

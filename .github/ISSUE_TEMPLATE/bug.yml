@@ -1,36 +1,33 @@
-name: 报告故障 · Report a bug
-description: 说明如何重现问题及实际结果。 Share the steps and what happened.
+name: Report a bug
+description: Share the steps, what you expected and what happened.
 body:
-  - type: markdown
-    attributes:
-      value: |
-        请先[搜索已有问题](https://github.com/StatelessAI/oona/issues?q=is%3Aissue)，相同问题可在原帖补充。**标题和内容都将公开。** 请使用虚构数据，勿贴宝宝照片、家庭或健康资料、密码、密钥、验证码、回执查询码、原始截图或日志。账号与隐私问题请[联系支持](https://oona.statelessai.uk/contact/#privacy)。
-
-        [Search existing issues](https://github.com/StatelessAI/oona/issues?q=is%3Aissue) first and add details to a matching report. **The title and report are public.** Use fictional data. Omit photos, family or health details, passwords, keys, verification or lookup codes, raw screenshots and logs. [Contact support](https://oona.statelessai.uk/en/contact/#privacy) for account or privacy questions.
-  - type: input
-    id: environment
-    attributes:
-      label: 设备、系统与 Oona 版本 · Device, OS and Oona version
-      description: 网站问题请填写浏览器和版本。 For website issues, include your browser and version.
-    validations:
-      required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: 复现步骤 · Steps to reproduce
-      description: 从哪个页面开始？依次做了什么？ Which screen did you start on and what did you do next?
-    validations:
-      required: true
-  - type: textarea
-    id: expected
-    attributes:
-      label: 预期结果 · What did you expect?
-    validations:
-      required: true
-  - type: textarea
-    id: actual
-    attributes:
-      label: 实际结果 · What happened instead?
-      description: 如果偶尔发生，请说明频率。 If it happens intermittently, mention how often.
-    validations:
-      required: true
+- type: markdown
+  attributes:
+    value: "[Search existing issues](https://github.com/StatelessAI/oona/issues?q=is%3Aissue) first and add details to a matching report. **The title and report are public.** Use fictional data. Omit photos, family or health details, passwords, keys, verification or lookup codes, raw screenshots and logs. [Contact support](https://oona.statelessai.uk/en/contact/#privacy) for account or privacy questions.\n"
+- type: input
+  id: environment
+  attributes:
+    label: Device, OS and Oona version
+    description: For website issues, include your browser and version.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    description: Which screen did you start on and what did you do next?
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: What did you expect?
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: What happened instead?
+    description: If it happens intermittently, mention how often.
+  validations:
+    required: true

@@ -1,0 +1,27 @@
+name: 功能建议
+description: 说说你想完成的任务和遇到的困难。
+body:
+- type: markdown
+  attributes:
+    value: '请先[搜索已有建议](https://github.com/StatelessAI/oona/issues?q=is%3Aissue)。**标题和内容都将公开。** 请用虚构场景，勿贴宝宝照片、家庭或健康资料、密码、密钥、验证码、回执查询码、原始截图或日志。也可以[通过官网反馈](https://oona.statelessai.uk/contact/#feedback)。
+
+      '
+- type: textarea
+  id: task
+  attributes:
+    label: 使用场景
+    placeholder: 夜间喂奶时，我只有一只手能操作手机。
+  validations:
+    required: true
+- type: textarea
+  id: obstacle
+  attributes:
+    label: 目前的困难
+  validations:
+    required: true
+- type: textarea
+  id: outcome
+  attributes:
+    label: 希望达到的效果
+  validations:
+    required: true

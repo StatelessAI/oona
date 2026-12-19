@@ -11,7 +11,15 @@
 
 **Oona** 把喂奶、睡眠和换尿布记在同一条时间线上。家人来接手时，你可以只分享对方需要的内容，比如上一顿奶的时间和奶量。
 
-## 快速上手
+## 从这里开始
+
+| 我想做什么 | 去哪里 |
+| --- | --- |
+| 记录第一顿奶、补记或确认保存结果 | [记录与核对](https://github.com/StatelessAI/oona/wiki/Guide-zh-CN#记录与核对) |
+| 让家人接手，选择对方能看到的内容 | [家庭分享](https://github.com/StatelessAI/oona/wiki/Guide-zh-CN#分享与提醒) |
+| 寻求账号帮助、管理权限或申请删除 | [账号与隐私](https://github.com/StatelessAI/oona/wiki/Guide-zh-CN#账号与隐私) |
+
+### 常见问题
 
 <details>
 <summary><strong>怎样记下第一顿奶？</strong></summary>
@@ -37,6 +45,8 @@
 [阅读完整指南 →](https://github.com/StatelessAI/oona/wiki/Guide-zh-CN)
 
 ## 问题与建议
+
+欢迎在 [Discord](https://discord.com/invite/P4STtxTX8A) 交流使用方法。账号或隐私问题请[私下联系支持](https://oona.statelessai.uk/contact/#privacy)。
 
 先[搜索已有问题](https://github.com/StatelessAI/oona/issues?q=is%3Aissue)。如果有人遇到了同样的情况，可以直接在原帖补充复现步骤。
 

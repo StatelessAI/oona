@@ -11,12 +11,20 @@
 
 **Oona** brings feeds, naps and diaper changes together on one timeline. When another caregiver takes over, you can share just the details they need, like the time and amount of the last bottle.
 
-## Getting started
+## Start here
+
+| I want to… | Open |
+| --- | --- |
+| Log a first feed or check whether an entry was saved | [Recording guide](https://github.com/StatelessAI/oona/wiki/Guide-en#logging-and-checking-entries) |
+| Choose what another caregiver can see | [Family sharing](https://github.com/StatelessAI/oona/wiki/Guide-en#sharing-and-reminders) |
+| Get account help, review permissions or request deletion | [Accounts and privacy](https://github.com/StatelessAI/oona/wiki/Guide-en#accounts-and-privacy) |
+
+### Common questions
 
 <details>
 <summary><strong>How do I log a feed?</strong></summary>
 
-Sign in and choose your baby. On **Today**, tap **Bottle**, check the time and amount, then save. Once you see confirmation, open **Log** to find the entry.
+Sign in and choose your baby. On **Today**, tap **Bottle**, check the time and amount, then save. Once you see confirmation, open **Records** to find the entry.
 
 </details>
 
@@ -37,6 +45,8 @@ Saving a bottle entry keeps it in your account. Open the entry, choose a family 
 [Read the full guide →](https://github.com/StatelessAI/oona/wiki/Guide-en)
 
 ## Feedback
+
+Join [Discord](https://discord.com/invite/P4STtxTX8A) for tips from other caregivers. For account or privacy questions, [contact support privately](https://oona.statelessai.uk/en/contact/#privacy).
 
 [Search existing issues](https://github.com/StatelessAI/oona/issues?q=is%3Aissue) first. If someone has reported the same problem, add your steps to that thread.
 
